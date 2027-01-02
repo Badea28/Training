@@ -1,2 +1,3 @@
  Intalled VS Code, Live Server and Git again
 Semantic HTML and the Recipes site
+Learn CSS
